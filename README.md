@@ -1,0 +1,33 @@
+# Algorithm
+
+アルゴリズムの講義で扱った内容を、Python・JavaScript・C の3言語で実装したリポジトリです。
+
+## ディレクトリ構成
+
+```
+.
+├── README.md
+└── lec01/
+    ├── README.md                        # アルゴリズムの解説
+    ├── GreatestCommonDivisor.{py,js,c}  # 最大公約数
+    └── InsertionSort.{py,js,c}          # 挿入ソート
+```
+
+## 収録アルゴリズム
+
+### lec01
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| 最大公約数（ユークリッドの互除法） | `GreatestCommonDivisor` | O(log min(x, y)) |
+| 挿入ソート（昇順） | `InsertionSort` | 最悪・平均 O(n²)、最良 O(n) |
+
+各アルゴリズムの解説は [lec01/README.md](lec01/README.md) にあります。
+
+動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
+
+## 注意点
+
+- JavaScript 版は、標準入力を最後（EOF）まで読んでから処理を始めます。パイプを使わずに実行したときは、入力したあとに `Ctrl + D` を押してください。
+- JavaScript 版は `/dev/stdin` から読むので、Windows ではそのままでは動きません。
+- C 版は値を `int` で扱うので、入力は 10^9 程度までを想定しています。
