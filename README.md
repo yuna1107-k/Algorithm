@@ -10,7 +10,9 @@
 └── lec01/
     ├── README.md                        # アルゴリズムの解説
     ├── GreatestCommonDivisor.{py,js,c}  # 最大公約数
-    └── InsertionSort.{py,js,c}          # 挿入ソート
+    ├── InsertionSort.{py,js,c}          # 挿入ソート
+    ├── PrimeNumber.{py,js,c}            # 素数の個数
+    └── MaxProfit.{py,js,c}              # 最大利益
 ```
 
 ## 収録アルゴリズム
@@ -21,6 +23,8 @@
 |---|---|---|
 | 最大公約数（ユークリッドの互除法） | `GreatestCommonDivisor` | O(log min(x, y)) |
 | 挿入ソート（昇順） | `InsertionSort` | 最悪・平均 O(n²)、最良 O(n) |
+| 素数の個数（試し割り法） | `PrimeNumber` | 1つの数 x あたり O(√x) |
+| 最大利益 | `MaxProfit` | O(n) |
 
 各アルゴリズムの解説は [lec01/README.md](lec01/README.md) にあります。
 
