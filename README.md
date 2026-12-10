@@ -7,12 +7,16 @@
 ```
 .
 ├── README.md
-└── lec01/
+├── lec01/
+│   ├── README.md                        # アルゴリズムの解説
+│   ├── GreatestCommonDivisor.{py,js,c}  # 最大公約数
+│   ├── InsertionSort.{py,js,c}          # 挿入ソート
+│   ├── PrimeNumber.{py,js,c}            # 素数の個数
+│   └── MaxProfit.{py,js,c}              # 最大利益
+└── lec02/
     ├── README.md                        # アルゴリズムの解説
-    ├── GreatestCommonDivisor.{py,js,c}  # 最大公約数
-    ├── InsertionSort.{py,js,c}          # 挿入ソート
-    ├── PrimeNumber.{py,js,c}            # 素数の個数
-    └── MaxProfit.{py,js,c}              # 最大利益
+    ├── BubbleSort.{py,js,c}             # バブルソート
+    └── SelectionSort.{py,js,c}          # 選択ソート
 ```
 
 ## 収録アルゴリズム
@@ -26,7 +30,14 @@
 | 素数の個数（試し割り法） | `PrimeNumber` | 1つの数 x あたり O(√x) |
 | 最大利益 | `MaxProfit` | O(n) |
 
-各アルゴリズムの解説は [lec01/README.md](lec01/README.md) にあります。
+### lec02
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| バブルソート（昇順） | `BubbleSort` | 最悪・平均 O(n²)、最良 O(n) |
+| 選択ソート（昇順） | `SelectionSort` | 常に O(n²) |
+
+各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)）にあります。
 
 動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
 
