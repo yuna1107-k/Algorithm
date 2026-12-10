@@ -17,7 +17,8 @@
     ├── README.md                        # アルゴリズムの解説
     ├── BubbleSort.{py,js,c}             # バブルソート
     ├── SelectionSort.{py,js,c}          # 選択ソート
-    └── StableSort.{py,js,c}             # 安定なソートの判定
+    ├── StableSort.{py,js,c}             # 安定なソートの判定
+    └── ShellSort.{py,js,c}              # シェルソート
 ```
 
 ## 収録アルゴリズム
@@ -38,6 +39,7 @@
 | バブルソート（昇順） | `BubbleSort` | 最悪・平均 O(n²)、最良 O(n) |
 | 選択ソート（昇順） | `SelectionSort` | 常に O(n²) |
 | 安定なソートの判定（バブルソートと選択ソート） | `StableSort` | ソート O(n²)、判定 O(n⁴) |
+| シェルソート（昇順） | `ShellSort` | 最悪 O(n^1.5)（間隔 1, 4, 13, 40, … の場合） |
 
 各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)）にあります。
 
