@@ -8,17 +8,23 @@
 .
 ├── README.md
 ├── lec01/
-│   ├── README.md                        # アルゴリズムの解説
-│   ├── GreatestCommonDivisor.{py,js,c}  # 最大公約数
-│   ├── InsertionSort.{py,js,c}          # 挿入ソート
-│   ├── PrimeNumber.{py,js,c}            # 素数の個数
-│   └── MaxProfit.{py,js,c}              # 最大利益
-└── lec02/
-    ├── README.md                        # アルゴリズムの解説
-    ├── BubbleSort.{py,js,c}             # バブルソート
-    ├── SelectionSort.{py,js,c}          # 選択ソート
-    ├── StableSort.{py,js,c}             # 安定なソートの判定
-    └── ShellSort.{py,js,c}              # シェルソート
+│   ├── README.md                               # アルゴリズムの解説
+│   ├── GreatestCommonDivisor.{py,js,c}         # 最大公約数
+│   ├── InsertionSort.{py,js,c}                 # 挿入ソート
+│   ├── PrimeNumber.{py,js,c}                   # 素数の個数
+│   └── MaxProfit.{py,js,c}                     # 最大利益
+├── lec02/
+│   ├── README.md                               # アルゴリズムの解説
+│   ├── BubbleSort.{py,js,c}                    # バブルソート
+│   ├── SelectionSort.{py,js,c}                 # 選択ソート
+│   ├── StableSort.{py,js,c}                    # 安定なソートの判定
+│   └── ShellSort.{py,js,c}                     # シェルソート
+└── lec03/
+    ├── README.md                               # アルゴリズムの解説
+    ├── Stack.{py,js,c}                         # スタック（逆ポーランド記法の計算）
+    ├── Queue.{py,js,c}                         # キュー（ラウンドロビンスケジューリング）
+    ├── InteractiveList.{py,js,c}               # 双方向連結リスト
+    └── AreaOnTheCrossSectionDiagram.{py,js,c}  # 断面図の面積
 ```
 
 ## 収録アルゴリズム
@@ -41,7 +47,16 @@
 | 安定なソートの判定（バブルソートと選択ソート） | `StableSort` | ソート O(n²)、判定 O(n⁴) |
 | シェルソート（昇順） | `ShellSort` | 最悪 O(n^1.5)（間隔 1, 4, 13, 40, … の場合） |
 
-各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)）にあります。
+### lec03
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| スタック（逆ポーランド記法の計算） | `Stack` | O(トークン数) |
+| キュー（ラウンドロビンスケジューリング） | `Queue` | O(n + 処理時間の合計 / q) |
+| 双方向連結リスト | `InteractiveList` | insert・deleteFirst・deleteLast は O(1)、delete は O(n) |
+| 断面図の面積 | `AreaOnTheCrossSectionDiagram` | O(n)（n は文字列の長さ） |
+
+各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)）にあります。
 
 動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
 
