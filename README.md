@@ -19,12 +19,18 @@
 │   ├── SelectionSort.{py,js,c}                 # 選択ソート
 │   ├── StableSort.{py,js,c}                    # 安定なソートの判定
 │   └── ShellSort.{py,js,c}                     # シェルソート
-└── lec03/
+├── lec03/
+│   ├── README.md                               # アルゴリズムの解説
+│   ├── Stack.{py,js,c}                         # スタック（逆ポーランド記法の計算）
+│   ├── Queue.{py,js,c}                         # キュー（ラウンドロビンスケジューリング）
+│   ├── InteractiveList.{py,js,c}               # 双方向連結リスト
+│   └── AreaOnTheCrossSectionDiagram.{py,js,c}  # 断面図の面積
+└── lec04/
     ├── README.md                               # アルゴリズムの解説
-    ├── Stack.{py,js,c}                         # スタック（逆ポーランド記法の計算）
-    ├── Queue.{py,js,c}                         # キュー（ラウンドロビンスケジューリング）
-    ├── InteractiveList.{py,js,c}               # 双方向連結リスト
-    └── AreaOnTheCrossSectionDiagram.{py,js,c}  # 断面図の面積
+    ├── LinearSearch.{py,js,c}                  # 線形探索
+    ├── BinarySearch.{py,js,c}                  # 二分探索
+    ├── Dictionary.{py,js,c}                    # 辞書（ハッシュ表）
+    └── Allocation.{py,js,c}                    # 割り当て（答えの二分探索）
 ```
 
 ## 収録アルゴリズム
@@ -56,7 +62,16 @@
 | 双方向連結リスト | `InteractiveList` | insert・deleteFirst・deleteLast は O(1)、delete は O(n) |
 | 断面図の面積 | `AreaOnTheCrossSectionDiagram` | O(n)（n は文字列の長さ） |
 
-各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)）にあります。
+### lec04
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| 線形探索 | `LinearSearch` | O(nq)（n は S の個数、q は T の個数） |
+| 二分探索 | `BinarySearch` | O(q log q + q log n)（T の並べ替えを含む） |
+| 辞書（ハッシュ表・オープンアドレス法） | `Dictionary` | 1回の命令あたり平均 O(1) |
+| 割り当て（トラックの最大積載量の最小値） | `Allocation` | O(n log(荷物の重さの合計)) |
+
+各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)、[lec04](lec04/README.md)）にあります。
 
 動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
 
