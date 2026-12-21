@@ -25,12 +25,18 @@
 │   ├── Queue.{py,js,c}                         # キュー（ラウンドロビンスケジューリング）
 │   ├── InteractiveList.{py,js,c}               # 双方向連結リスト
 │   └── AreaOnTheCrossSectionDiagram.{py,js,c}  # 断面図の面積
-└── lec04/
+├── lec04/
+│   ├── README.md                               # アルゴリズムの解説
+│   ├── LinearSearch.{py,js,c}                  # 線形探索
+│   ├── BinarySearch.{py,js,c}                  # 二分探索
+│   ├── Dictionary.{py,js,c}                    # 辞書（ハッシュ表）
+│   └── Allocation.{py,js,c}                    # 割り当て（答えの二分探索）
+└── lec05/
     ├── README.md                               # アルゴリズムの解説
-    ├── LinearSearch.{py,js,c}                  # 線形探索
-    ├── BinarySearch.{py,js,c}                  # 二分探索
-    ├── Dictionary.{py,js,c}                    # 辞書（ハッシュ表）
-    └── Allocation.{py,js,c}                    # 割り当て（答えの二分探索）
+    ├── AllChallenge.{py,js,c}                  # 全探索（数の和を作れるか）
+    ├── MergeSort.{py,js,c}                     # マージソート
+    ├── KochCurve.{py,js,c}                     # コッホ曲線
+    └── MergeCount.{py,js,c}                    # 反転数（マージソートで数える）
 ```
 
 ## 収録アルゴリズム
@@ -71,7 +77,16 @@
 | 辞書（ハッシュ表・オープンアドレス法） | `Dictionary` | 1回の命令あたり平均 O(1) |
 | 割り当て（トラックの最大積載量の最小値） | `Allocation` | O(n log(荷物の重さの合計)) |
 
-各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)、[lec04](lec04/README.md)）にあります。
+### lec05
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| 全探索（数の和を作れるか） | `AllChallenge` | O(n × 和の最大値 + q) |
+| マージソート（昇順） | `MergeSort` | O(n log n) |
+| コッホ曲線 | `KochCurve` | O(4^n) |
+| 反転数（マージソートで数える） | `MergeCount` | O(n log n) |
+
+各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)、[lec04](lec04/README.md)、[lec05](lec05/README.md)）にあります。
 
 動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
 
