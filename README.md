@@ -31,12 +31,18 @@
 │   ├── BinarySearch.{py,js,c}                  # 二分探索
 │   ├── Dictionary.{py,js,c}                    # 辞書（ハッシュ表）
 │   └── Allocation.{py,js,c}                    # 割り当て（答えの二分探索）
-└── lec05/
+├── lec05/
+│   ├── README.md                               # アルゴリズムの解説
+│   ├── AllChallenge.{py,js,c}                  # 全探索（数の和を作れるか）
+│   ├── MergeSort.{py,js,c}                     # マージソート
+│   ├── KochCurve.{py,js,c}                     # コッホ曲線
+│   └── MergeCount.{py,js,c}                    # 反転数（マージソートで数える）
+└── lec06/
     ├── README.md                               # アルゴリズムの解説
-    ├── AllChallenge.{py,js,c}                  # 全探索（数の和を作れるか）
-    ├── MergeSort.{py,js,c}                     # マージソート
-    ├── KochCurve.{py,js,c}                     # コッホ曲線
-    └── MergeCount.{py,js,c}                    # 反転数（マージソートで数える）
+    ├── CountingSort.{py,js,c}                  # 計数ソート
+    ├── Partition.{py,js,c}                     # 分割
+    ├── QuickSort.{py,js,c}                     # クイックソート（安定かの判定つき）
+    └── MinimumCostSort.{py,js,c}               # 最小コストソート
 ```
 
 ## 収録アルゴリズム
@@ -86,7 +92,16 @@
 | コッホ曲線 | `KochCurve` | O(4^n) |
 | 反転数（マージソートで数える） | `MergeCount` | O(n log n) |
 
-各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)、[lec04](lec04/README.md)、[lec05](lec05/README.md)）にあります。
+### lec06
+
+| アルゴリズム | ファイル名 | 計算量 |
+|---|---|---|
+| 計数ソート（昇順） | `CountingSort` | O(n + k)（k は値の最大値） |
+| 分割 | `Partition` | O(n) |
+| クイックソート（昇順、安定かの判定つき） | `QuickSort` | 平均 O(n log n)、最悪 O(n²) |
+| 最小コストソート | `MinimumCostSort` | O(n log n) |
+
+各アルゴリズムの解説は、各ディレクトリの README（[lec01](lec01/README.md)、[lec02](lec02/README.md)、[lec03](lec03/README.md)、[lec04](lec04/README.md)、[lec05](lec05/README.md)、[lec06](lec06/README.md)）にあります。
 
 動作確認環境：Python 3.14 / Node.js 26 / Apple clang 21（macOS）
 
